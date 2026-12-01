@@ -73,18 +73,6 @@ Farklı ihtiyaçlara yönelik geliştirdiğim uygulamalar, otomasyon sistemleri,
 
 ---
 
-## Teknik Yaklaşımım
-
-Yazılım geliştirirken temel önceliklerim:
-
-- **Security:** Güvenli kodlama, input validation ve olası güvenlik açıklarının önlenmesi.
-- **Performance:** Gereksiz işlem, kaynak tüketimi ve performans darboğazlarının azaltılması.
-- **Maintainability:** Okunabilir, modüler ve uzun vadede geliştirilebilir kod.
-- **Testability:** Test edilebilir mimari ve hata senaryolarının önceden değerlendirilmesi.
-- **Simplicity:** Gereksiz karmaşıklıktan kaçınarak en etkili çözümü üretmek.
-
----
-
 ## Eğitim İçerikleri
 
 Yazılım öğrenmek isteyenler için teorik bilgiyi uygulamayla birleştiren içerikler hazırlıyorum.
