@@ -66,6 +66,7 @@ Farklı ihtiyaçlara yönelik geliştirdiğim uygulamalar, otomasyon sistemleri,
 | [**Dizgin HTML**](https://github.com/EnginArslan49/dizgin-html) | HTML ile geliştirilen ücretsiz toplu dosya adlandırma programı. |
 | [**Dizgin Python**](https://github.com/EnginArslan49/dizgin-python) | Python ile geliştirilen ücretsiz toplu dosya adlandırma programı. |
 | [**İkiz Dosyalar**](https://github.com/EnginArslan49/ikiz-dosyalar) | İki klasörü veya dosyayı karşılaştıran ücretsiz Windows programı. Eksik, farklı ve boyutu tutmayan dosyaları gösterir; internet gerektirmez, dosyalarınızı değiştirmez veya silmez, sonuçları TXT raporu olarak kaydeder. |
+| [**Pixel Cetvel**](https://github.com/EnginArslan49/pixel-cetvel) | Tarayıcıda çalışan ücretsiz Türkçe, İngilizce, Fransızca ve ispanyolca dil destekli ekran tasarımı ve piksel ölçme aracı. Wireframe çizin, mesafe ölçün, katmanları yönetin, PNG/TXT/JSON olarak indirin. |
 | [**STOK360**](https://github.com/EnginArslan49/Stok360-Stok-Y-netim-Satis-Raporlama-Sistemi) | Stok yönetimi, ürün takibi ve satış raporlama süreçlerini kapsayan otomasyon projesi. |
 
 ### 🔬 Araştırma ve Teknik Dokümantasyon
